@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proses Pembuatan Pintu Joinery</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #f4f6f8, #e8eef2);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 25px 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 30px;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      margin: 20px;
+      width: 340px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .card h2 {
+      background: #3498db;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      font-size: 22px;
+    }
+    .steps {
+      padding: 15px;
+      line-height: 1.6;
+    }
+    .steps li {
+      margin-bottom: 8px;
+    }
+    .diagram {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .diagram img {
+      width: 90%;
+      max-width: 1000px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Proses Pembuatan 3 Jenis Pintu</h1>
+    <p>Visualisasi tahapan produksi untuk tiga jenis pintu utama</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="c:\Users\HP\Downloads\Copilot_20260813_093452.png" alt="Joinery Door">
+      <h2>Joinery Door</h2>
+      <ul class="steps">
+        <li>Cutting — Pemotongan kayu sesuai ukuran desain.</li>
+        <li>Moulding — Pembentukan profil dan detail panel.</li>
+        <li>Lamination — Penempelan lapisan pelindung atau veneer.</li>
+        <li>Calibration — Penyesuaian ketebalan dan permukaan.</li>
+        <li>Clamping — Penekanan agar sambungan kuat dan presisi.</li>
+        <li>Finishing — Pengecatan atau pelapisan akhir untuk estetika.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\HP\Downloads\Copilot_20260813_100217.png" alt="Slab Door">
+      <h2>Slab Door</h2>
+      <ul class="steps">
+        <li>Cutting — Pemotongan lembaran kayu solid atau MDF.</li>
+        <li>Lamination — Pelapisan permukaan dengan veneer atau PVC.</li>
+        <li>Clamping — Penekanan agar lapisan menempel sempurna.</li>
+        <li>CNC — Pemotongan presisi untuk lubang handle dan engsel.</li>
+        <li>Calibration — Pemerataan permukaan dan ketebalan.</li>
+        <li>Finishing — Proses akhir untuk tampilan halus dan modern.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\HP\Downloads\Copilot_20260813_100210.png" alt="Flush Door">
+      <h2>Flush Door</h2>
+      <ul class="steps">
+        <li>Cutting — Pemotongan papan inti dan lapisan luar.</li>
+        <li>Lamination — Penempelan lapisan veneer atau HPL.</li>
+        <li>Clamping — Penekanan agar struktur pintu solid.</li>
+        <li>CNC — Pemotongan presisi untuk hardware pintu.</li>
+        <li>Calibration — Penyesuaian ketebalan dan permukaan akhir.</li>
+        <li>Finishing — Pelapisan akhir untuk tampilan minimalis.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="diagram">
+    <h2>Diagram Proses Produksi (Flowchart)</h2>
+    <img src="joinery-flowchart.jpg" alt="Diagram Flowchart Joinery Door, Slab Door, Flush Door">
+  </div>
+
+  <footer>
+    © 2026 Workshop Joinery Indonesia — Desain & Produksi Pintu Berkualitas
+  </footer>
+</body>
+</html>
